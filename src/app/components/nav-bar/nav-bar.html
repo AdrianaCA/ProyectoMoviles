@@ -1,0 +1,42 @@
+<mat-toolbar color="primary">
+    <span class="opcion opcion1" matButton [matMenuTriggerFor]="menu"><mat-icon>more_vert</mat-icon></span>
+        <mat-menu #menu="matMenu">
+            <button mat-menu-item routerLink="components/contador">Contador</button>
+            <button mat-menu-item routerLink="components/matatopos">Matatopos</button>
+            <button mat-menu-item routerLink="components/carrera">Carrera</button>
+            <button mat-menu-item routerLink="components/eye-candy">Eye Candy</button>
+            <button mat-menu-item routerLink="components/lista/lista-personajes">Lista Personajes</button>
+            <button mat-menu-item routerLink="components/formulario-registro">Formulario Registro</button>
+            <button mat-menu-item routerLink="components/formulario-halloween">Formulario Halloween</button>
+            <button mat-menu-item routerLink="components/kanban/kanban-board">Kanban Board</button>
+        </mat-menu>
+
+    <!--
+    <span class="example-spacer"></span>
+    <span class="opcion opcion2" routerLink="components/contador">Contador</span>
+    <span class="example-spacer"></span>
+    <span class="opcion opcion2" routerLink="components/matatopos">Matatopos</span>
+    <span class="example-spacer"></span>
+    <span class="opcion opcion2" routerLink="components/carrera">Carrera</span>
+    <span class="example-spacer"></span>
+    <span class="opcion opcion2" [routerLink]="['/paso-parametros', pi]">Paso Parámetros</span>
+    <span class="example-spacer"></span>
+    <span class="opcion opcion2" routerLink="components/eye-candy">Eye Candy</span>
+    <span class="example-spacer"></span>
+    <span class="opcion opcion2" routerLink="components/lista/lista-personajes">Lista Personajes</span>
+    <span class="example-spacer"></span>
+    <span class="opcion opcion2" routerLink="components/formulario-registro">Formulario Registro</span>
+    <span class="example-spacer"></span>
+    <span class="opcion opcion2" routerLink="components/formulario-halloween">Formulario Halloween</span>
+    <span class="example-spacer"></span>
+    <span class="opcion opcion2" routerLink="components/kanban/kanban-board">Kanban Board</span>
+    <span class="example-spacer"></span>
+    -->
+
+    <span class="example-spacer"></span>
+
+    <span class="opcion"><mat-slide-toggle [checked]="temaActual == 'halloween'" (change)="cambiarTema('halloween')">Halloween</mat-slide-toggle></span>
+    <span class="opcion"><mat-slide-toggle [checked]="temaActual == 'navidad'" (change)="cambiarTema('navidad')">Navidad</mat-slide-toggle></span>
+    <span class="opcion"><mat-slide-toggle [checked]="temaActual == 'normal'" (change)="cambiarTema('normal')">Normal</mat-slide-toggle></span>
+    <!--<mat-icon fontIcon="account_box"></mat-icon>-->
+</mat-toolbar>

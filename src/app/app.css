@@ -1,0 +1,15 @@
+/* EL NUEVO CONTENEDOR PRINCIPAL */
+.contenedor-root {
+    /* Mantiene las propiedades que definiste */
+    width: 100%;
+    min-height: 85vh; /* Ajustado para dejar espacio para la barra de navegación */
+    /*background-color: rgb(198, 232, 226);
+    border: solid 2px black;*/
+    
+    /* Propiedades de Flexbox para centrar el formulario */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+

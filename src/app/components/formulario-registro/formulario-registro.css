@@ -1,0 +1,78 @@
+/* --- Contenedor general del formulario --- */
+form {
+    width: 100%;
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 25px 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+}
+
+/* --- Cada campo con su etiqueta e input --- */
+.contenedor-campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.contenedor-campo label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+/* --- Inputs estilizados --- */
+.contenedor-campo input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contenedor-campo input:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 4px rgba(74, 144, 226, 0.5);
+}
+
+/* --- Mensajes de error --- */
+.mensaje-error {
+    color: #d40000;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* --- Botones --- */
+button {
+    padding: 10px 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+button[type="submit"] {
+    background: #4CAF50;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background: #45a049;
+    transform: scale(1.03);
+}
+
+button[type="button"] {
+    background: #e74c3c;
+    color: white;
+}
+
+button[type="button"]:hover {
+    background: #d64332;
+    transform: scale(1.03);
+}

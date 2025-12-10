@@ -1,0 +1,64 @@
+<div class="contenedor-listas">
+    <div class="example-container">
+        <h2>To do: {{ todo.length }}</h2>
+
+        <div
+            cdkDropList
+            #todoList="cdkDropList"
+            [cdkDropListData]="todo"
+            [cdkDropListConnectedTo]="[doingList, doneList]"
+            class="example-list"
+            (cdkDropListDropped)="drop($event)">
+            @for (tarea of todo; track tarea) {
+                <div class="item-kanban" cdkDrag>
+                    <app-kanban-card [t]="tarea"></app-kanban-card>
+                    <mat-icon (click)="eliminarTarea(tarea.id, 0)">delete</mat-icon>
+                </div>
+            }
+        </div>
+
+        
+    </div>
+
+    <div class="example-container">
+        <h2>Doing: {{ doing.length }}</h2>
+
+        <div
+            cdkDropList
+            #doingList="cdkDropList"
+            [cdkDropListData]="doing"
+            [cdkDropListConnectedTo]="[todoList, doneList]"
+            class="example-list"
+            (cdkDropListDropped)="drop($event)">
+            @for (tarea of doing; track tarea) {
+                <div class="item-kanban" cdkDrag>
+                    <app-kanban-card [t]="tarea"></app-kanban-card>
+                    <mat-icon (click)="eliminarTarea(tarea.id, 1)">delete</mat-icon>
+                </div>
+            }
+        </div>
+    </div>
+
+    <div class="example-container">
+        <h2>Done: {{ done.length }}</h2>
+
+        <div
+            cdkDropList
+            #doneList="cdkDropList"
+            [cdkDropListData]="done"
+            [cdkDropListConnectedTo]="[doingList, todoList]"
+            class="example-list"
+            (cdkDropListDropped)="drop($event)">
+            @for (tarea of done; track tarea) {
+                <div class="item-kanban" cdkDrag>
+                    <app-kanban-card [t]="tarea"></app-kanban-card>
+                    <mat-icon (click)="eliminarTarea(tarea.id, 2)">delete</mat-icon>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<div class="boton-anadir">
+    <button type="button" (click)="anadirTarea()">Añadir tarea</button>
+</div>

@@ -1,0 +1,90 @@
+/* Contenedor general del diálogo */
+:host ::ng-deep .mat-mdc-dialog-container .mdc-dialog__surface {
+  border-radius: 18px !important;
+  padding: 0 !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25) !important;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+/* Título */
+h2[mat-dialog-title] {
+  margin: 0;
+  padding: 20px 24px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  background: #4f46e5;
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+/* Contenido */
+mat-dialog-content {
+  padding: 24px !important;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Campos de texto */
+mat-form-field {
+  width: 100%;
+}
+
+mat-form-field .mat-mdc-floating-label {
+  color: #4f46e5 !important;
+}
+
+mat-form-field .mdc-notched-outline__leading,
+mat-form-field .mdc-notched-outline__notch,
+mat-form-field .mdc-notched-outline__trailing {
+  border-color: #c3c4ff !important;
+}
+
+mat-form-field:hover .mdc-notched-outline__leading,
+mat-form-field:hover .mdc-notched-outline__notch,
+mat-form-field:hover .mdc-notched-outline__trailing {
+  border-color: #8183ff !important;
+}
+
+/* Botones */
+mat-dialog-actions {
+  padding: 16px 24px !important;
+  border-top: 1px solid #e6e6e6;
+  background: #fafafa;
+}
+
+button[mat-button] {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+button[mat-raised-button] {
+  background: #4f46e5;
+  color: white;
+  font-weight: 500;
+  padding: 6px 20px;
+  border-radius: 8px;
+  transition: 0.2s ease;
+}
+
+button[mat-raised-button]:hover {
+  background: #4338ca;
+}
+
+/* Animación suave */
+:host ::ng-deep .mdc-dialog__surface {
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

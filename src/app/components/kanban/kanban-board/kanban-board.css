@@ -1,0 +1,151 @@
+/* ----------- CONTENEDOR PRINCIPAL ----------- */
+.contenedor-listas {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    justify-content: center;
+    padding: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ----------- COLUMNAS ----------- */
+.example-container {
+    width: 350px;
+    background: linear-gradient(180deg, #f9f9f9, #ececec);
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease;
+}
+
+.example-container:hover {
+    transform: scale(1.02);
+}
+
+.example-container h2 {
+    text-align: center;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+/* Colores distintos por columna */
+.example-container:nth-child(1) h2 { background: #ff6f61; } /* To Do */
+.example-container:nth-child(2) h2 { background: #f7c325; } /* Doing */
+.example-container:nth-child(3) h2 { background: #58c472; } /* Done */
+
+/* ----------- LISTAS ----------- */
+.example-list {
+    border: 2px dashed #ccc;
+    min-height: 120px;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 10px;
+    transition: border-color 0.2s ease;
+}
+
+.example-list.cdk-drop-list-dragging {
+    border-color: #4a90e2;
+}
+
+/* ----------- TARJETAS (KANBAN CARDS) ----------- */
+app-kanban-card {
+    display: block;
+    margin-bottom: 12px;
+}
+
+
+app-kanban-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ----------- ÍCONOS DE BORRAR ----------- */
+mat-icon {
+    cursor: pointer;
+    color: #b40000;
+    margin-bottom: 12px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+mat-icon:hover {
+    color: #ff0000;
+    transform: scale(1.2);
+}
+
+/* ----------- EFECTOS DEL DRAG & DROP ----------- */
+.cdk-drag-preview {
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+.cdk-drag-placeholder {
+    opacity: 0;
+}
+
+.cdk-drag-animating {
+    transition: transform 250ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.example-list.cdk-drop-list-dragging .example-box:not(.cdk-drag-placeholder) {
+    transition: transform 250ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+/* ----------- BOTÓN DE AÑADIR ----------- */
+.boton-anadir {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.boton-anadir button {
+    background: #4a90e2;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.25s ease;
+}
+
+.boton-anadir button:hover {
+    background-color: #357ac8;
+    transform: scale(1.05);
+}
+
+.item-kanban {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    cursor: grab;
+}
+
+/* evita que el card se haga pequeñito */
+.item-kanban app-kanban-card {
+    flex: 1; /* ocupa todo el espacio disponible */
+}
+
+/* papelera */
+.item-kanban mat-icon {
+    cursor: pointer;
+    color: #c40000;
+    font-size: 22px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.item-kanban mat-icon:hover {
+    transform: scale(1.2);
+    color: #ff0000;
+}

@@ -1,0 +1,22 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+/* Normal */
+body.tema-normal {
+  background: #1d1d1d url('/images/fondo-normal.jpg') no-repeat center/cover;
+  /*color: #ffffff;*/
+}
+
+/* Halloween */
+body.tema-halloween {
+  background: #1d1d1d url('/images/fondo-halloween.jpg') no-repeat center/cover;
+  /*color: #ff7518;*/
+}
+
+/* Navidad */
+body.tema-navidad {
+  background: #e0f7fa url('/images/fondo-navidad.jpg') no-repeat center/cover;
+  /*color: #b00020;*/
+}

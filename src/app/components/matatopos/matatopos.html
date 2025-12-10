@@ -1,0 +1,11 @@
+<div class="tablero">
+    <div class="casilla" *ngFor="let t of topos; let i = index">
+        <div class="topo" *ngIf="t == 1; else noTopo" (click)="matarTopo(i)"></div>
+    </div>
+</div>
+
+<div class="contador-puntos">{{numero}}</div>
+
+<ng-template #noTopo>
+    <div class="no-topo" (click)="fallo()"></div>
+</ng-template>

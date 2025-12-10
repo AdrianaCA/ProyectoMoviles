@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+    margin: 0; 
+    padding: 0; 
+}
+
+.contenedor {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;   /* Los coloca en fila */
+    justify-content: center;
+    align-items: center;
+    gap: 30px;             /* Separación entre formulario y lista */
+    padding: 20px;
+
+    background-image: url('/images/fondo-halloween.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #333; 
+}
+
+/* --- ESTILO DEL FONDO --- */
+.fondo {
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- ESTILO DEL CONTENEDOR DE CAMPOS (FORMULARIO) --- */
+.campos {
+    width: 90%; 
+    max-width: 400px; 
+    height: auto; 
+    
+    /* CLAVE: Fondo Translúcido (Marrón oscuro con 85% de opacidad) */
+    background-color: rgba(37, 27, 19, 0.85); /* rgba(Marron R, Marron G, Marron B, Opacidad) */
+    
+    border: 3px solid #e87e04; /* Borde Naranja Ocre Intenso */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(232, 126, 4, 0.6);
+    
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    padding: 30px 20px; 
+}
+
+::ng-deep .mdc-label {
+    color: #e87e04 !important;
+}
+
+/* --- ESTILO DE CADA CAMPO/GRUPO DE INPUT --- */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    overflow-wrap: break-word; 
+    word-wrap: break-word;
+}
+
+/* Etiquetas (Labels) */
+.campo label {
+    color: #e87e04; /* Cambiado a gris oscuro para visibilidad en fondo claro */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Estilo para los inputs */
+.campo input[type="text"], 
+.campo input[type="password"],
+.campo input[type="email"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9; /* Fondo muy claro para los inputs */
+    color: #333; /* Texto oscuro */
+}
+
+/* --- ESTILO DEL BOTÓN DE ENVIAR (100% Ancho) --- */
+.campos button[type="submit"], 
+.campos input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    
+    /* Estilo del Botón: Naranja Principal */
+    background-color: #ff8c00; /* Naranja Calabaza principal */
+    color: #382415; /* Texto marrón oscuro para contraste */
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.campos button[type="submit"]:hover,
+.campos input[type="submit"]:hover {
+    background-color: rgba(232, 126, 4, 0.6); /* Azul más oscuro al pasar el ratón */
+}
+
+/* --- ESTILO DE LOS MENSAJES DE ERROR --- */
+.mensaje-error {
+    margin-top: 5px; 
+    color: #cc0000; /* Rojo tradicional para error */
+    font-size: 0.9em;
+    font-weight: bold;
+    overflow-wrap: break-word; 
+    word-wrap: break-word;
+}
+
+/* --- ESTILO DEL MENSAJE GENERAL --- */
+.mensaje {
+    color: #ff8c00; 
+    text-align: center;
+    margin-top: 15px;
+    font-size: 1.1em;
+}
+
+/*lista invitados*/
+/* --- ESTILO DE LA LISTA DE INVITADOS REGISTRADOS --- */
+.lista-invitados {
+    width: 90%;
+    max-width: 500px;
+    margin: 30px auto 50px auto;
+    padding: 20px;
+
+    background-color: rgba(37, 27, 19, 0.85); /* Igual que el formulario */
+    border: 3px solid #e87e04;               /* Naranja ocre */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(232, 126, 4, 0.6);
+
+    color: #ff8c00;
+    font-family: "Georgia", serif;
+}
+
+/* Título de la lista */
+.lista-invitados h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #ff8c00;
+    text-shadow: 0 0 8px rgba(232, 126, 4, 0.5);
+}
+
+/* Cada invitado */
+.lista-invitados ul {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-invitados li {
+    background-color: rgba(60, 40, 25, 0.8);
+    border: 1px solid #e87e04;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+
+    color: #f2d7b5; /* Beige claro para buen contraste */
+    font-size: 1em;
+    line-height: 1.4em;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* Nombre en negrita y más grande */
+.lista-invitados li strong {
+    color: #ff8c00;
+    font-size: 1.1em;
+    margin-bottom: 3px;
+}
