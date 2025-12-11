@@ -4,12 +4,6 @@
     color: white;
 }
 
-.meperdonas {
-    width: 200px;
-    height: 200px;
-    background-image: url('/images/gato-troste.jpg');
-}
-
 .chibis {
     display: flex;
     flex-direction: column;
